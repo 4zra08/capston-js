@@ -1,0 +1,25 @@
+{
+  "name": "17-capstone",
+  "version": "1.0.0",
+  "description": "",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "server":"json-server --watch db.json --port 5004"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/4zra08/capston-js.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/4zra08/capston-js/issues"
+  },
+  "homepage": "https://github.com/4zra08/capston-js#readme",
+  "dependencies": {
+    "json-server": "^1.0.0-beta.15"
+  }
+}
